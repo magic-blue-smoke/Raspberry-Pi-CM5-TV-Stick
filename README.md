@@ -57,4 +57,12 @@ With USB2.0 routed to USB-C connector, board can be used:
 - in "gadget mode" as USB Mass Storage Device, Ethernet Adapter, etc.
 - to programm CM5 eMMC flash by entering USB boot mode. To boot CM5 through USB, the nBOOT button must be pressed at the time of connecting power
 
+## Board 3D model
+<img width="721" height="347" alt="image" src="https://github.com/user-attachments/assets/c1c356e7-a7c8-46f7-95e6-b44c33860ad4" />
 
+3D files:
+- [STEP file](CM5_TV_Stick_Lite.step.zip)
+- [CM5 official STEP files](https://pip.raspberrypi.com/categories/1096-design-files)
+
+Known issues:
+- model has threaded CM5 mounting standoffs, while they are non-threaded 3.2mm inner diameter 
